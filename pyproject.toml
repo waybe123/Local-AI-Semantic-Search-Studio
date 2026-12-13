@@ -1,0 +1,11 @@
+[project]
+name = "local-ai-semantic-search-studio"
+version = "1.0.0"
+description = "100% local, privacy-first multimodal semantic search platform for images and documents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

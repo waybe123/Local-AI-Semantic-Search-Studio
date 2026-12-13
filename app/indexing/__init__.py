@@ -1,0 +1,1 @@
+"""File discovery, parsing, vector indexing, and pipeline orchestration."""

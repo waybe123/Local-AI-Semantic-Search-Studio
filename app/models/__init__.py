@@ -1,0 +1,1 @@
+"""Embedding model catalog, local manager, and runtime inference."""

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="16" x2="236" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C3023"/>
+      <stop offset="55%" stop-color="#15221A"/>
+      <stop offset="100%" stop-color="#0D1410"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="56" y1="56" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="60%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#294536" stroke-width="6"/>
+  <!-- Subtle emerald grid lines -->
+  <path d="M56 96H200M56 160H200M96 56V200M160 56V200" stroke="#294536" stroke-width="2" stroke-opacity="0.6"/>
+  <!-- Search lens handle -->
+  <path d="M158 158L204 204" stroke="url(#ringGrad)" stroke-width="20" stroke-linecap="round"/>
+  <!-- Outer lens ring -->
+  <circle cx="114" cy="114" r="62" fill="#0D1410" fill-opacity="0.88" stroke="url(#ringGrad)" stroke-width="12"/>
+  <!-- Vector lattice inside lens -->
+  <path d="M84 118L114 82L144 106L116 144L84 118Z" stroke="#22C55E" stroke-width="4" fill="#15803D" fill-opacity="0.35"/>
+  <path d="M114 82L116 144M84 118L144 106" stroke="#4ADE80" stroke-width="3" stroke-opacity="0.75"/>
+  <!-- Embedding nodes -->
+  <circle cx="114" cy="82" r="7" fill="#F0FDF4" stroke="#22C55E" stroke-width="3"/>
+  <circle cx="84" cy="118" r="7" fill="#4ADE80"/>
+  <circle cx="144" cy="106" r="7" fill="#4ADE80"/>
+  <circle cx="116" cy="144" r="7" fill="#22C55E"/>
+  <circle cx="114" cy="112" r="5" fill="#F0FDF4"/>
+</svg>

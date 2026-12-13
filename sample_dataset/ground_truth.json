@@ -1,0 +1,332 @@
+{
+  "dataset_name": "Synthetic Multimodal Evaluation Benchmark v1",
+  "dataset_disclaimer": "Programmatically generated privacy-safe test dataset. Synthetic metrics measure controlled retrieval behavior and are not equivalent to unconstrained real-world photography benchmarks.",
+  "image_count": 40,
+  "document_count": 24,
+  "total_queries": 30,
+  "exact_duplicate_pairs": [
+    [
+      "red_sports_car_01.png",
+      "red_sports_car_01_exact_copy.png"
+    ],
+    [
+      "ocean_sunset_02.png",
+      "ocean_sunset_02_exact_copy.png"
+    ]
+  ],
+  "near_duplicate_pairs": [
+    [
+      "modern_glass_architecture_01.png",
+      "modern_glass_architecture_01_near_dup.jpg"
+    ],
+    [
+      "snowy_forest_02.png",
+      "snowy_forest_02_near_dup.jpg"
+    ]
+  ],
+  "text_to_image_queries": [
+    {
+      "query_id": "t2i-01",
+      "query": "A red sports car on a mountain road",
+      "relevant": {
+        "red_sports_car_01.png": 2,
+        "red_sports_car_02.png": 2,
+        "red_sports_car_03.png": 2,
+        "red_sports_car_04.png": 2,
+        "red_sports_car_05.png": 2,
+        "red_sports_car_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-02",
+      "query": "Crimson race car driving on highway in green hills",
+      "relevant": {
+        "red_sports_car_01.png": 2,
+        "red_sports_car_02.png": 2,
+        "red_sports_car_03.png": 2,
+        "red_sports_car_04.png": 2,
+        "red_sports_car_05.png": 2,
+        "red_sports_car_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-03",
+      "query": "Modern architecture with glass windows",
+      "relevant": {
+        "modern_glass_architecture_01.png": 2,
+        "modern_glass_architecture_02.png": 2,
+        "modern_glass_architecture_03.png": 2,
+        "modern_glass_architecture_04.png": 2,
+        "modern_glass_architecture_05.png": 2,
+        "modern_glass_architecture_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-04",
+      "query": "Contemporary skyscraper facade with blue glass panels",
+      "relevant": {
+        "modern_glass_architecture_01.png": 2,
+        "modern_glass_architecture_02.png": 2,
+        "modern_glass_architecture_03.png": 2,
+        "modern_glass_architecture_04.png": 2,
+        "modern_glass_architecture_05.png": 2,
+        "modern_glass_architecture_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-05",
+      "query": "A sunset over the ocean",
+      "relevant": {
+        "ocean_sunset_01.png": 2,
+        "ocean_sunset_02.png": 2,
+        "ocean_sunset_03.png": 2,
+        "ocean_sunset_04.png": 2,
+        "ocean_sunset_05.png": 2,
+        "ocean_sunset_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-06",
+      "query": "Golden sun reflecting on dark sea waves at dusk",
+      "relevant": {
+        "ocean_sunset_01.png": 2,
+        "ocean_sunset_02.png": 2,
+        "ocean_sunset_03.png": 2,
+        "ocean_sunset_04.png": 2,
+        "ocean_sunset_05.png": 2,
+        "ocean_sunset_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-07",
+      "query": "A forest covered in snow",
+      "relevant": {
+        "snowy_forest_01.png": 2,
+        "snowy_forest_02.png": 2,
+        "snowy_forest_03.png": 2,
+        "snowy_forest_04.png": 2,
+        "snowy_forest_05.png": 2,
+        "snowy_forest_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-08",
+      "query": "Winter evergreen pine trees with white snow",
+      "relevant": {
+        "snowy_forest_01.png": 2,
+        "snowy_forest_02.png": 2,
+        "snowy_forest_03.png": 2,
+        "snowy_forest_04.png": 2,
+        "snowy_forest_05.png": 2,
+        "snowy_forest_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-09",
+      "query": "An airplane flying above clouds",
+      "relevant": {
+        "airplane_clouds_01.png": 2,
+        "airplane_clouds_02.png": 2,
+        "airplane_clouds_03.png": 2,
+        "airplane_clouds_04.png": 2,
+        "airplane_clouds_05.png": 2,
+        "airplane_clouds_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-10",
+      "query": "Commercial jet aircraft in blue sky over white cloud layer",
+      "relevant": {
+        "airplane_clouds_01.png": 2,
+        "airplane_clouds_02.png": 2,
+        "airplane_clouds_03.png": 2,
+        "airplane_clouds_04.png": 2,
+        "airplane_clouds_05.png": 2,
+        "airplane_clouds_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-11",
+      "query": "Desert canyon sandstone rock formations under sun",
+      "relevant": {
+        "desert_canyon_01.png": 2,
+        "desert_canyon_02.png": 2,
+        "desert_canyon_03.png": 2,
+        "desert_canyon_04.png": 2,
+        "desert_canyon_05.png": 2,
+        "desert_canyon_06.png": 2
+      }
+    },
+    {
+      "query_id": "t2i-12",
+      "query": "Arid orange mesa cliffs in a sunny desert landscape",
+      "relevant": {
+        "desert_canyon_01.png": 2,
+        "desert_canyon_02.png": 2,
+        "desert_canyon_03.png": 2,
+        "desert_canyon_04.png": 2,
+        "desert_canyon_05.png": 2,
+        "desert_canyon_06.png": 2
+      }
+    }
+  ],
+  "image_to_image_queries": [
+    {
+      "query_id": "i2i-01",
+      "reference_image": "red_sports_car_01.png",
+      "relevant": {
+        "red_sports_car_02.png": 2,
+        "red_sports_car_03.png": 2,
+        "red_sports_car_04.png": 2,
+        "red_sports_car_05.png": 2,
+        "red_sports_car_06.png": 2
+      }
+    },
+    {
+      "query_id": "i2i-02",
+      "reference_image": "modern_glass_architecture_01.png",
+      "relevant": {
+        "modern_glass_architecture_02.png": 2,
+        "modern_glass_architecture_03.png": 2,
+        "modern_glass_architecture_04.png": 2,
+        "modern_glass_architecture_05.png": 2,
+        "modern_glass_architecture_06.png": 2
+      }
+    },
+    {
+      "query_id": "i2i-03",
+      "reference_image": "ocean_sunset_01.png",
+      "relevant": {
+        "ocean_sunset_02.png": 2,
+        "ocean_sunset_03.png": 2,
+        "ocean_sunset_04.png": 2,
+        "ocean_sunset_05.png": 2,
+        "ocean_sunset_06.png": 2
+      }
+    },
+    {
+      "query_id": "i2i-04",
+      "reference_image": "snowy_forest_01.png",
+      "relevant": {
+        "snowy_forest_02.png": 2,
+        "snowy_forest_03.png": 2,
+        "snowy_forest_04.png": 2,
+        "snowy_forest_05.png": 2,
+        "snowy_forest_06.png": 2
+      }
+    },
+    {
+      "query_id": "i2i-05",
+      "reference_image": "airplane_clouds_01.png",
+      "relevant": {
+        "airplane_clouds_02.png": 2,
+        "airplane_clouds_03.png": 2,
+        "airplane_clouds_04.png": 2,
+        "airplane_clouds_05.png": 2,
+        "airplane_clouds_06.png": 2
+      }
+    },
+    {
+      "query_id": "i2i-06",
+      "reference_image": "desert_canyon_01.png",
+      "relevant": {
+        "desert_canyon_02.png": 2,
+        "desert_canyon_03.png": 2,
+        "desert_canyon_04.png": 2,
+        "desert_canyon_05.png": 2,
+        "desert_canyon_06.png": 2
+      }
+    }
+  ],
+  "document_queries": [
+    {
+      "query_id": "doc-01",
+      "query": "How does FAISS IndexHNSWFlat compare to IndexFlatIP?",
+      "relevant": {
+        "01_vector_indexing_faiss.md": 2
+      }
+    },
+    {
+      "query_id": "doc-02",
+      "query": "Why use BM25 for exact part numbers and error codes?",
+      "relevant": {
+        "02_bm25_keyword_retrieval.md": 2,
+        "03_reciprocal_rank_fusion.md": 1
+      }
+    },
+    {
+      "query_id": "doc-03",
+      "query": "Combining dense retrieval and keyword ranking with RRF k=60",
+      "relevant": {
+        "03_reciprocal_rank_fusion.md": 2
+      }
+    },
+    {
+      "query_id": "doc-04",
+      "query": "Shared multimodal vector space for images and text tokens",
+      "relevant": {
+        "04_clip_multimodal_space.md": 2,
+        "05_siglip_sigmoid_loss.md": 1
+      }
+    },
+    {
+      "query_id": "doc-05",
+      "query": "Memory usage on RTX 3060 6 GB laptop GPU with fp16",
+      "relevant": {
+        "06_rtx3060_vram_budget.md": 2
+      }
+    },
+    {
+      "query_id": "doc-06",
+      "query": "Difference between SHA-256 exact hash and pHash near duplicates",
+      "relevant": {
+        "07_perceptual_image_hashing.md": 2,
+        "23_duplicate_review_workflow.md": 1
+      }
+    },
+    {
+      "query_id": "doc-07",
+      "query": "Avoiding re-embedding unchanged files during incremental indexing",
+      "relevant": {
+        "08_incremental_indexing_pipeline.md": 2
+      }
+    },
+    {
+      "query_id": "doc-08",
+      "query": "Blocking Windows junctions and symlinks in directory scans",
+      "relevant": {
+        "24_windows_junction_security.md": 2,
+        "09_privacy_local_architecture.md": 1
+      }
+    },
+    {
+      "query_id": "doc-09",
+      "query": "Overlapping chunks for PDF and DOCX page extraction",
+      "relevant": {
+        "10_document_chunking_strategies.md": 2
+      }
+    },
+    {
+      "query_id": "doc-10",
+      "query": "Limitations of 2D PCA projection of embedding vectors",
+      "relevant": {
+        "11_pca_embedding_projection.md": 2
+      }
+    },
+    {
+      "query_id": "doc-11",
+      "query": "Handling CUDA out of memory with CPU fallback",
+      "relevant": {
+        "13_cpu_fallback_inference.md": 2,
+        "06_rtx3060_vram_budget.md": 1
+      }
+    },
+    {
+      "query_id": "doc-12",
+      "query": "Supporting Turkish and English text retrieval with E5",
+      "relevant": {
+        "18_multilingual_e5_turkish.md": 2
+      }
+    }
+  ]
+}

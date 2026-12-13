@@ -1,0 +1,1 @@
+"""Collection exploration, 2D PCA visualization, and report generation."""

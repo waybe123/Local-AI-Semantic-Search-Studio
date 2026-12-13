@@ -1,0 +1,503 @@
+{
+  "hardware": {
+    "cpu_name": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "cpu_physical_cores": 14,
+    "cpu_logical_threads": 20,
+    "ram_total_gb": 15.71,
+    "ram_available_gb": 4.49,
+    "ram_used_percent": 71.4,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_count": 1,
+    "vram_total_mb": 6144.0,
+    "vram_available_mb": 5286.2,
+    "vram_used_mb": 857.8,
+    "gpu_utilization_percent": 0.0,
+    "driver_version": "610.91",
+    "disk_total_gb": 454.92,
+    "disk_free_gb": 66.59,
+    "recommended_device": "cuda",
+    "recommended_profile": "balanced",
+    "recommended_batch_size": 16,
+    "recommended_precision": "fp16",
+    "recommended_multimodal_model": "openclip-vit-b-32",
+    "recommended_text_model": "all-minilm-l6-v2",
+    "os_info": "Windows 11 (AMD64)"
+  },
+  "dataset": {
+    "name": "Synthetic Multimodal Evaluation Benchmark v1",
+    "images": 40,
+    "documents": 24,
+    "total_queries": 30
+  },
+  "demo_indexing_job": {
+    "job_id": "8634bd3b-fd7",
+    "collection_id": "9bc1679d-db6",
+    "status": "completed",
+    "phase": "finished",
+    "total_files": 64,
+    "processed_files": 64,
+    "indexed_files": 64,
+    "skipped_files": 0,
+    "failed_files": 0,
+    "missing_files": 0,
+    "chunks_created": 24,
+    "started_at": 640562.3973779,
+    "elapsed_sec": 1.566,
+    "files_per_sec": 40.88,
+    "images_per_sec": 25.55,
+    "chunks_per_sec": 15.33,
+    "peak_vram_mb": 837.79,
+    "peak_ram_mb": 1815.86,
+    "device_used": "cuda",
+    "errors": []
+  },
+  "evaluation_runs": [
+    {
+      "name": "text_to_image (openclip-vit-b-32)",
+      "category": "text_to_image",
+      "model_id": "openclip-vit-b-32",
+      "metrics": {
+        "precision@1": 0.75,
+        "recall@1": 0.125,
+        "hit_rate@1": 0.75,
+        "precision@3": 0.9167,
+        "recall@3": 0.4583,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.9,
+        "recall@5": 0.75,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 0.875,
+        "ndcg@5": 0.8787,
+        "query_count": 12,
+        "mean_latency_ms": 16.54,
+        "p95_latency_ms": 39.87,
+        "indexing_throughput_fps": 5.46,
+        "peak_vram_mb": 322.99,
+        "peak_ram_mb": 1411.21
+      }
+    },
+    {
+      "name": "image_to_image (openclip-vit-b-32)",
+      "category": "image_to_image",
+      "model_id": "openclip-vit-b-32",
+      "metrics": {
+        "precision@1": 0.8333,
+        "recall@1": 0.1667,
+        "hit_rate@1": 0.8333,
+        "precision@3": 0.8889,
+        "recall@3": 0.5333,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.9333,
+        "recall@5": 0.9333,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.5,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 0.9167,
+        "ndcg@5": 0.9152,
+        "query_count": 6,
+        "mean_latency_ms": 20.48,
+        "p95_latency_ms": 24.69,
+        "indexing_throughput_fps": 5.46,
+        "peak_vram_mb": 322.99,
+        "peak_ram_mb": 1411.21
+      }
+    },
+    {
+      "name": "text_to_image (siglip-vit-b-16)",
+      "category": "text_to_image",
+      "model_id": "siglip-vit-b-16",
+      "metrics": {
+        "precision@1": 0.9167,
+        "recall@1": 0.1528,
+        "hit_rate@1": 0.9167,
+        "precision@3": 0.9444,
+        "recall@3": 0.4722,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.8833,
+        "recall@5": 0.7361,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 0.9583,
+        "ndcg@5": 0.898,
+        "query_count": 12,
+        "mean_latency_ms": 17.23,
+        "p95_latency_ms": 22.78,
+        "indexing_throughput_fps": 7.82,
+        "peak_vram_mb": 765.68,
+        "peak_ram_mb": 1540.05
+      }
+    },
+    {
+      "name": "image_to_image (siglip-vit-b-16)",
+      "category": "image_to_image",
+      "model_id": "siglip-vit-b-16",
+      "metrics": {
+        "precision@1": 0.8333,
+        "recall@1": 0.1667,
+        "hit_rate@1": 0.8333,
+        "precision@3": 0.9444,
+        "recall@3": 0.5667,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.9333,
+        "recall@5": 0.9333,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.5,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 0.9167,
+        "ndcg@5": 0.9191,
+        "query_count": 6,
+        "mean_latency_ms": 16.49,
+        "p95_latency_ms": 19.89,
+        "indexing_throughput_fps": 7.82,
+        "peak_vram_mb": 765.68,
+        "peak_ram_mb": 1540.05
+      }
+    },
+    {
+      "name": "duplicate_detection (openclip-vit-b-32)",
+      "category": "duplicate_detection",
+      "model_id": "openclip-vit-b-32",
+      "metrics": {
+        "exact_precision": 1.0,
+        "exact_recall": 1.0,
+        "near_recall": 1.0,
+        "exact_groups_found": 2,
+        "perceptual_groups_found": 5,
+        "semantic_groups_found": 6,
+        "search_latency_ms": 10.92,
+        "indexing_throughput_fps": 5.46,
+        "peak_vram_mb": 322.99,
+        "peak_ram_mb": 1411.21
+      }
+    },
+    {
+      "name": "document_semantic (all-minilm-l6-v2)",
+      "category": "document_semantic",
+      "model_id": "all-minilm-l6-v2",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.4444,
+        "recall@3": 0.9583,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1417,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9855,
+        "query_count": 12,
+        "mean_latency_ms": 14.24,
+        "p95_latency_ms": 36.78,
+        "indexing_throughput_fps": 9.34,
+        "peak_vram_mb": 765.68,
+        "peak_ram_mb": 1674.09
+      }
+    },
+    {
+      "name": "document_bm25 (all-minilm-l6-v2)",
+      "category": "document_bm25",
+      "model_id": "all-minilm-l6-v2",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.3889,
+        "recall@3": 0.875,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1417,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9733,
+        "query_count": 12,
+        "mean_latency_ms": 2.4,
+        "p95_latency_ms": 2.7,
+        "indexing_throughput_fps": 9.34,
+        "peak_vram_mb": 765.68,
+        "peak_ram_mb": 1674.09
+      }
+    },
+    {
+      "name": "document_hybrid (all-minilm-l6-v2)",
+      "category": "document_hybrid",
+      "model_id": "all-minilm-l6-v2",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.4444,
+        "recall@3": 0.9583,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1417,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9855,
+        "query_count": 12,
+        "mean_latency_ms": 10.91,
+        "p95_latency_ms": 15.8,
+        "indexing_throughput_fps": 9.34,
+        "peak_vram_mb": 765.68,
+        "peak_ram_mb": 1674.09
+      }
+    },
+    {
+      "name": "document_semantic (bge-small-en-v1.5)",
+      "category": "document_semantic",
+      "model_id": "bge-small-en-v1.5",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.4444,
+        "recall@3": 0.9583,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1333,
+        "recall@10": 0.9583,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9855,
+        "query_count": 12,
+        "mean_latency_ms": 19.97,
+        "p95_latency_ms": 30.84,
+        "indexing_throughput_fps": 18.75,
+        "peak_vram_mb": 818.8,
+        "peak_ram_mb": 1803.71
+      }
+    },
+    {
+      "name": "document_bm25 (bge-small-en-v1.5)",
+      "category": "document_bm25",
+      "model_id": "bge-small-en-v1.5",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.3889,
+        "recall@3": 0.875,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1417,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9733,
+        "query_count": 12,
+        "mean_latency_ms": 2.84,
+        "p95_latency_ms": 5.74,
+        "indexing_throughput_fps": 18.75,
+        "peak_vram_mb": 818.8,
+        "peak_ram_mb": 1803.71
+      }
+    },
+    {
+      "name": "document_hybrid (bge-small-en-v1.5)",
+      "category": "document_hybrid",
+      "model_id": "bge-small-en-v1.5",
+      "metrics": {
+        "precision@1": 1.0,
+        "recall@1": 0.7917,
+        "hit_rate@1": 1.0,
+        "precision@3": 0.4444,
+        "recall@3": 0.9583,
+        "hit_rate@3": 1.0,
+        "precision@5": 0.2667,
+        "recall@5": 0.9583,
+        "hit_rate@5": 1.0,
+        "precision@10": 0.1417,
+        "recall@10": 1.0,
+        "hit_rate@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@5": 0.9825,
+        "query_count": 12,
+        "mean_latency_ms": 16.07,
+        "p95_latency_ms": 21.09,
+        "indexing_throughput_fps": 18.75,
+        "peak_vram_mb": 818.8,
+        "peak_ram_mb": 1803.71
+      }
+    }
+  ],
+  "sample_text_to_image": [
+    {
+      "query": "A red sports car on a mountain road",
+      "latency_ms": 39.68,
+      "top_3": [
+        {
+          "file_name": "red_sports_car_06.png",
+          "similarity_score": 0.3256
+        },
+        {
+          "file_name": "red_sports_car_02.png",
+          "similarity_score": 0.3235
+        },
+        {
+          "file_name": "red_sports_car_04.png",
+          "similarity_score": 0.3229
+        }
+      ]
+    },
+    {
+      "query": "Modern architecture with glass windows",
+      "latency_ms": 15.71,
+      "top_3": [
+        {
+          "file_name": "modern_glass_architecture_01_near_dup.jpg",
+          "similarity_score": 0.2765
+        },
+        {
+          "file_name": "modern_glass_architecture_06.png",
+          "similarity_score": 0.2736
+        },
+        {
+          "file_name": "modern_glass_architecture_03.png",
+          "similarity_score": 0.2733
+        }
+      ]
+    },
+    {
+      "query": "A sunset over the ocean",
+      "latency_ms": 15.82,
+      "top_3": [
+        {
+          "file_name": "ocean_sunset_04.png",
+          "similarity_score": 0.331
+        },
+        {
+          "file_name": "ocean_sunset_03.png",
+          "similarity_score": 0.3278
+        },
+        {
+          "file_name": "ocean_sunset_01.png",
+          "similarity_score": 0.3241
+        }
+      ]
+    },
+    {
+      "query": "A forest covered in snow",
+      "latency_ms": 15.22,
+      "top_3": [
+        {
+          "file_name": "snowy_forest_01.png",
+          "similarity_score": 0.2731
+        },
+        {
+          "file_name": "snowy_forest_02.png",
+          "similarity_score": 0.2729
+        },
+        {
+          "file_name": "snowy_forest_05.png",
+          "similarity_score": 0.2701
+        }
+      ]
+    },
+    {
+      "query": "An airplane flying above clouds",
+      "latency_ms": 18.74,
+      "top_3": [
+        {
+          "file_name": "airplane_clouds_04.png",
+          "similarity_score": 0.3096
+        },
+        {
+          "file_name": "airplane_clouds_06.png",
+          "similarity_score": 0.3078
+        },
+        {
+          "file_name": "airplane_clouds_01.png",
+          "similarity_score": 0.3066
+        }
+      ]
+    }
+  ],
+  "sample_image_to_image": {
+    "reference": "red_sports_car_01.png",
+    "latency_ms": 27.9,
+    "top_3": [
+      {
+        "file_name": "red_sports_car_01_exact_copy.png",
+        "similarity_score": 1.0
+      },
+      {
+        "file_name": "red_sports_car_01.png",
+        "similarity_score": 1.0
+      },
+      {
+        "file_name": "red_sports_car_03.png",
+        "similarity_score": 0.9934
+      }
+    ]
+  },
+  "sample_document_hybrid": {
+    "query": "How does Reciprocal Rank Fusion combine dense and BM25 rankings?",
+    "latency_ms": 33.35,
+    "top_3": [
+      {
+        "file_name": "03_reciprocal_rank_fusion.md",
+        "score": 0.032787,
+        "dense_rank": 1,
+        "bm25_rank": 1
+      },
+      {
+        "file_name": "02_bm25_keyword_retrieval.md",
+        "score": 0.032258,
+        "dense_rank": 2,
+        "bm25_rank": 2
+      },
+      {
+        "file_name": "12_retrieval_evaluation_metrics.md",
+        "score": 0.031746,
+        "dense_rank": 3,
+        "bm25_rank": 3
+      }
+    ]
+  },
+  "sample_duplicates": {
+    "exact_duplicate_groups": 2,
+    "perceptual_near_duplicate_groups": 5,
+    "semantic_similarity_groups": 6
+  },
+  "vector_index_benchmark_10k": {
+    "numpy_flat": {
+      "build_ms": 30.12,
+      "mean_search_ms": 9.412,
+      "vectors": 10000,
+      "dim": 512
+    },
+    "faiss_flat": {
+      "build_ms": 48.04,
+      "mean_search_ms": 11.853,
+      "vectors": 10000,
+      "dim": 512
+    },
+    "faiss_hnsw": {
+      "build_ms": 592.87,
+      "mean_search_ms": 13.419,
+      "vectors": 10000,
+      "dim": 512
+    }
+  }
+}

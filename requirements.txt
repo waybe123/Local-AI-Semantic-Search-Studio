@@ -1,0 +1,27 @@
+# Core ML & Embedding Runtimes (PyTorch CUDA installed separately via cu126 index)
+open-clip-torch>=3.2.0
+sentence-transformers>=5.0.0
+onnxruntime>=1.20.0
+faiss-cpu>=1.10.0
+rank-bm25>=0.2.2
+
+# Image & Document Processing
+pillow>=11.0.0
+opencv-python-headless>=4.10.0
+ImageHash>=4.3.1
+pypdf>=5.0.0
+python-docx>=1.1.2
+numpy>=2.0.0
+
+# Backend API & Telemetry
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.9.0
+psutil>=6.0.0
+nvidia-ml-py>=12.560.0
+
+# Testing & Packaging
+httpx>=0.28.0
+pytest>=8.3.0
+pyinstaller>=6.11.0
